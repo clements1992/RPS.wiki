@@ -1,4 +1,4 @@
-# App06: Rock-Paper-Scissors Game
+# App05: Rock-Paper-Scissors Game
 ## Description
   
 If you are unable for any reason to be able to compile and run MonoGame projects, this is an alternative application.    

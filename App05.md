@@ -16,7 +16,7 @@ Rock paper scissors is a hand game usually played between two people, in which e
 [C# Graphical User Interface Tutorial]
 ## Features
 The application should:
-1. Display a suitable application heading
+1. ~~Display a suitable application heading~~
 2. Allow the player to enter their name and how many rounds make up one game
 3. Let the player select between Rock, Paper and Scissors
 4. Randomly selects between Rock, Paper and Scissors

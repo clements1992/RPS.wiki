@@ -18,12 +18,12 @@ Rock paper scissors is a hand game usually played between two people, in which e
 The application should:
 1. ~~Display a suitable application heading~~
 2. Allow the player to enter their name and how many rounds make up one game
-3. Let the player select between Rock, Paper and Scissors
-4. Randomly selects between Rock, Paper and Scissors
-5. Update the game score at the end of each round.
-6. Display who the winner is at the end of a game.
+3. ~~Let the player select between Rock, Paper and Scissors~~
+4. ~~Randomly selects between Rock, Paper and Scissors~~
+5. ~~Update the game score at the end of each round.~~
+6. ~~Display who the winner is at the end of a game.~~
 7. Ask the player at the end of a game if they want to play again.
-8. Restart the game if required.
+8. ~~Restart the game if required.~~
 ## Advanced Features
 1. High Score Table
 2. 2 Human Player Version       
